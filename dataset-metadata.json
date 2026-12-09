@@ -1,0 +1,18 @@
+{
+  "title": "Japanese Retro Console Video RGB & SCART Dataset",
+  "id": "quedejapon/retro-console-video-rgb-scart-eu-dataset",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "retro gaming",
+    "rgb scart",
+    "ntsc-j",
+    "crt",
+    "hardware",
+    "video consoles"
+  ],
+  "description": "Open technical dataset of 22 Japanese NTSC-J retro consoles for European CRTs and modern 4K TVs (EN/ES/FR/DE). Full guide: https://quedejapon.com/blogs/japanese-retro-gaming/japanese-retro-console-video-rgb-scart-60hz-europe-guide"
+}
